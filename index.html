@@ -4,34 +4,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ganit Gyan Mandir Online Tutor</title>
+<title>Ganit Gyan Mandir Online Tutors</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:Arial,sans-serif;color:#20304a;line-height:1.6}
 header{background:#102d50;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
 .logo{font-size:20px;font-weight:bold}
-nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+nav a{color:white;text-decoration:none;margin:7px;font-size:14px}
 .hero{background:linear-gradient(135deg,#eaf3ff,#d9eaff);text-align:center;padding:65px 20px}
 h1{font-size:36px;color:#123c69}
 section{padding:45px 7%;text-align:center}
 h2{color:#164b7e}
-.btn,button{display:inline-block;background:#1768c4;color:white;padding:12px 22px;border:0;border-radius:7px;text-decoration:none;cursor:pointer}
+.btn,button{display:inline-block;background:#1768c4;color:white;padding:12px 22px;border:0;border-radius:7px;text-decoration:none;cursor:pointer;margin:5px}
 .cards{display:flex;gap:15px;justify-content:center;flex-wrap:wrap}
 .card{background:#f1f6fc;padding:20px;border-radius:12px;flex:1;min-width:200px}
 form{max-width:520px;margin:auto;text-align:left}
 input,select,textarea{width:100%;padding:12px;margin:8px 0 15px;border:1px solid #ccd5df;border-radius:6px;font:inherit}
 footer{background:#102d50;color:white;text-align:center;padding:22px}
+@media(max-width:600px){h1{font-size:29px}nav{margin-top:12px}nav a{display:inline-block}}
 </style>
 </head>
 <body>
 
 <header>
-<div class="logo">📘 GANIT GYAN MANDIR</div>
+<div class="logo">📘 GANIT GYAN MANDIR ONLINE TUTORS</div>
 <nav>
 <a href="#home">Home</a>
 <a href="#about">About</a>
 <a href="#tutors">Find Tutors</a>
-<a href="#become">Become a Tutor</a>
+<a href="#become">Join as Tutor</a>
 <a href="#contact">Contact</a>
 </nav>
 </header>
@@ -45,34 +46,43 @@ footer{background:#102d50;color:white;text-align:center;padding:22px}
 </section>
 
 <section id="about">
-<h2>About Ganit Gyan Mandir</h2>
-<p>Ganit Gyan Mandir is an online tutoring platform connecting students with qualified and dedicated teachers. Our aim is to make quality education accessible through personalised online classes.</p>
-<p>We believe every student deserves the right guidance, individual attention and an opportunity to achieve academic success.</p>
+<h2>About Ganit Gyan Mandir Online Tutors</h2>
+<p>Ganit Gyan Mandir Online Tutors is an online tutoring platform connecting students with qualified and dedicated teachers.</p>
+<p>Our mission is to provide quality education through personalised online classes and expert guidance.</p>
 </section>
 
 <section id="tutors">
 <h2>Find Online Tutors</h2>
-<p>Online tuition for school students, college students and competitive examinations.</p>
+<p>Online tuition for school and college students.</p>
 <div class="cards">
-<div class="card"><h3>Classes 1–10</h3><p>All major school subjects.</p></div>
-<div class="card"><h3>Classes 11–12</h3><p>Science, Commerce and Arts streams.</p></div>
-<div class="card"><h3>College & Competitive Exams</h3><p>Subject-specific academic guidance.</p></div>
+<div class="card">
+<h3>Classes 1–5</h3>
+<p>All major school subjects.</p>
+</div>
+<div class="card">
+<h3>Classes 6–10</h3>
+<p>Mathematics, Science, English, Social Science and more.</p>
+</div>
+<div class="card">
+<h3>Classes 11–12</h3>
+<p>Science, Commerce and Arts subjects.</p>
+</div>
 </div>
 <a class="btn" href="#contact">Request a Tutor</a>
 </section>
 
 <section id="become">
 <h2>Become an Online Tutor</h2>
-<p>Are you a qualified teacher? Join Ganit Gyan Mandir and connect with students.</p>
+<p>Are you a qualified teacher? Join our platform and connect with students.</p>
 <a class="btn" href="#contact">Apply as a Tutor</a>
 </section>
 
 <section id="contact">
 <h2>Contact Us</h2>
-<p>Parents and students can submit their online tuition requirements.</p>
+<p>Parents and students can contact us for online tuition enquiries.</p>
 
 <form action="https://formsubmit.co/ganitgyanmandir@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="New Ganit Gyan Mandir Enquiry">
+<input type="hidden" name="_subject" value="New Ganit Gyan Mandir Tutor Enquiry">
 <input type="hidden" name="_captcha" value="false">
 
 <label>Your Name</label>
@@ -88,19 +98,25 @@ footer{background:#102d50;color:white;text-align:center;padding:22px}
 <select name="enquiry" required>
 <option value="">Select</option>
 <option>Find an Online Tutor</option>
-<option>Become a Tutor</option>
+<option>Become an Online Tutor</option>
 </select>
 
 <label>Select Class</label>
 <select id="classSelect" name="class" required>
 <option value="">Choose Class</option>
-<option>Class 1</option><option>Class 2</option>
-<option>Class 3</option><option>Class 4</option>
-<option>Class 5</option><option>Class 6</option>
-<option>Class 7</option><option>Class 8</option>
-<option>Class 9</option><option>Class 10</option>
-<option>Class 11</option><option>Class 12</option>
-<option>College</option><option>Competitive Exam</option>
+<option>Class 1</option>
+<option>Class 2</option>
+<option>Class 3</option>
+<option>Class 4</option>
+<option>Class 5</option>
+<option>Class 6</option>
+<option>Class 7</option>
+<option>Class 8</option>
+<option>Class 9</option>
+<option>Class 10</option>
+<option>Class 11</option>
+<option>Class 12</option>
+<option>College</option>
 </select>
 
 <div id="streamBox" style="display:none">
@@ -121,16 +137,17 @@ footer{background:#102d50;color:white;text-align:center;padding:22px}
 <label>Preferred Teaching Time</label>
 <input name="preferred_time" placeholder="Example: Evening 7 PM">
 
-<label>Your Message</label>
-<textarea name="message" rows="4" placeholder="Tell us your requirements"></textarea>
+<label>Additional Requirements</label>
+<textarea name="message" rows="4" placeholder="Write your requirements"></textarea>
 
-<button type="submit">Send Enquiry</button>
+<button type="submit">Submit Enquiry</button>
 </form>
 </section>
 
 <footer>
-<p>© 2026 Ganit Gyan Mandir Online Tutor</p>
+<p>© 2026 Ganit Gyan Mandir Online Tutors</p>
 <p>Quality Education. Better Future.</p>
+<p>Email: ganitgyanmandir@gmail.com</p>
 </footer>
 
 <script>
@@ -139,26 +156,48 @@ const streamBox=document.getElementById("streamBox");
 const streamSelect=document.getElementById("streamSelect");
 const subjectSelect=document.getElementById("subjectSelect");
 
-const school=["Mathematics","English","Hindi","Science","Social Science","Computer Science","Sanskrit","Urdu","Other"];
+const schoolSubjects=[
+"Mathematics","English","Hindi","Science",
+"Social Science","Computer Science","Sanskrit",
+"Urdu","Environmental Studies","Other"
+];
 
-const subjects={
-Science:["Physics","Chemistry","Mathematics","Biology","English","Computer Science","Physical Education","Other"],
-Commerce:["Accountancy","Business Studies","Economics","Mathematics","English","Informatics Practices","Other"],
-Arts:["History","Political Science","Geography","Economics","Sociology","Psychology","English","Other"]
+const class10Subjects=[
+"English","Hindi","Mathematics",
+"Science","Social Science","Information Technology",
+"Computer Applications","Sanskrit","Urdu","Other"
+];
+
+const streams={
+Science:[
+"Physics","Chemistry","Mathematics","Biology",
+"English","Computer Science","Physical Education",
+"Other"
+],
+Commerce:[
+"Accountancy","Business Studies","Economics",
+"Mathematics","English","Informatics Practices",
+"Entrepreneurship","Other"
+],
+Arts:[
+"History","Political Science","Geography",
+"Economics","Sociology","Psychology",
+"English","Fine Arts","Other"
+]
 };
 
 function showSubjects(list){
 subjectSelect.innerHTML='<option value="">Choose Subject</option>';
-list.forEach(s=>{
-let option=document.createElement("option");
-option.value=s;
-option.textContent=s;
+list.forEach(subject=>{
+const option=document.createElement("option");
+option.value=subject;
+option.textContent=subject;
 subjectSelect.appendChild(option);
 });
 }
 
 function updateSubjects(){
-let cls=classSelect.value;
+const cls=classSelect.value;
 streamBox.style.display="none";
 streamSelect.required=false;
 streamSelect.value="";
@@ -167,26 +206,34 @@ if(!cls){
 subjectSelect.innerHTML='<option value="">First select your class</option>';
 return;
 }
+
+if(cls==="Class 10"){
+showSubjects(class10Subjects);
+return;
+}
+
 if(cls==="Class 11"||cls==="Class 12"){
 streamBox.style.display="block";
 streamSelect.required=true;
 subjectSelect.innerHTML='<option value="">Select stream first</option>';
 return;
 }
+
 if(cls==="College"){
-showSubjects(["Mathematics","Physics","Chemistry","English","Computer Science","Economics","Other"]);
+showSubjects([
+"Mathematics","Physics","Chemistry","English",
+"Computer Science","Economics","Other"
+]);
 return;
 }
-if(cls==="Competitive Exam"){
-showSubjects(["CSIR-NET Mathematics","SSC","JKPSC","Other"]);
-return;
-}
-showSubjects(school);
+
+showSubjects(schoolSubjects);
 }
 
 classSelect.addEventListener("change",updateSubjects);
+
 streamSelect.addEventListener("change",()=>{
-showSubjects(subjects[streamSelect.value]||[]);
+showSubjects(streams[streamSelect.value]||[]);
 });
 </script>
 

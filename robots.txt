@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ganitgyanmandironlinetutor.github.io/ganit-gyan-mandir/sitemap.xml
